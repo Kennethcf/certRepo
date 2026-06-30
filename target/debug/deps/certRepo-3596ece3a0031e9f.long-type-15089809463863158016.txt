@@ -1,0 +1,2 @@
+fn({type error}, {type error}) -> impl std::future::Future<Output = Result<{type error}, {type error}>> {get_certificate}
+fn({type error}, {type error}) -> impl std::future::Future<Output = Result<{type error}, {type error}>> {get_certificate}: Handler<_, _>

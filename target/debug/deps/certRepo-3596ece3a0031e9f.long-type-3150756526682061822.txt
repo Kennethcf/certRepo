@@ -1,0 +1,1 @@
+impl std::future::Future<Output = Result<axum::Json<Vec<Certificate>>, StatusCode>>: Handler<_, _>
